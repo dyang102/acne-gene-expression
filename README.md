@@ -67,5 +67,3 @@ The [results folder](results/) also contains array quality checks, individual pr
 
 - Carlavan I, et al. (2018). Original acne scarring study and source of the expression data. [Paper](https://doi.org/10.1111/bjd.16680) · [GEO dataset](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE108110)
 - Durgin JS, et al. (2026). Spatial RNA study that motivated the gene selection. [Paper](https://doi.org/10.1172/jci.insight.198021)
-
-The Python analysis and repository documentation were prepared with assistance from ChatGPT.
