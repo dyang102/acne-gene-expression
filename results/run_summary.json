@@ -1,0 +1,53 @@
+{
+  "series": "GSE108110",
+  "platform": "GPL570",
+  "source_filename": "GSE108110_family (1).soft(2).gz",
+  "biopsies": 54,
+  "participants": 18,
+  "participants_per_group": {
+    "Non-scar-prone": 9,
+    "Scar-prone": 9
+  },
+  "probe_sets_per_biopsy": 54675,
+  "nonfinite_values": 0,
+  "excluded_arrays": 0,
+  "array_quality": {
+    "array_median_min": 6.84,
+    "array_median_max": 7.02,
+    "min_array_median_correlation": 0.953824451677888,
+    "pca_explained_percent": [
+      40.29044453555084,
+      13.935596584456542
+    ]
+  },
+  "primary": {
+    "measure": "fabp5_minus_crabp2",
+    "contrast": "day21_minus_early",
+    "primary": true,
+    "n_scar_prone": 9,
+    "n_non_scar_prone": 9,
+    "scar_prone_minus_non_scar_prone": -0.05111111111111081,
+    "standard_error": 0.1530502620580879,
+    "df": 14.864040332302647,
+    "ci_low": -0.377590102657434,
+    "ci_high": 0.2753678804352123,
+    "p_two_sided": 0.7430823213921536
+  },
+  "primary_permutation_count": 48620,
+  "primary_permutation_p_two_sided": 0.7611682435211847,
+  "exploratory_lipogenesis_association": {
+    "n": 18,
+    "slope": -1.0623945912115438,
+    "ci_low": -2.4199006136922736,
+    "ci_high": 0.29511143126918604,
+    "partial_correlation": -0.3955692196233745,
+    "residual_df": 15
+  },
+  "software": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8"
+  }
+}

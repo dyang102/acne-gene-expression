@@ -1,0 +1,11 @@
+target_gene,target_entrez_id,probe_set,annotated_symbol,annotated_entrez_id,included,decision
+FABP5,2171,202345_s_at,FABP5,2171,True,Unique matching annotation and eligible suffix
+CRABP2,1382,202575_at,CRABP2,1382,True,Unique matching annotation and eligible suffix
+FASN,2194,212218_s_at,FASN,2194,True,Unique matching annotation and eligible suffix
+FASN,2194,217006_x_at,FASN,2194,False,Cross-hybridizing or unsupported probe-set suffix
+AWAT1,158833,1560507_at,AWAT1,158833,True,Unique matching annotation and eligible suffix
+AWAT2,158835,,,,False,No platform match
+ACACA,31,212186_at,ACACA,31,True,Unique matching annotation and eligible suffix
+ACACA,31,214358_at,ACACA,31,True,Unique matching annotation and eligible suffix
+SREBF1,6720,1558875_at,SREBF1,6720,True,Unique matching annotation and eligible suffix
+SREBF1,6720,202308_at,SREBF1,6720,True,Unique matching annotation and eligible suffix
