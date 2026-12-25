@@ -1,6 +1,6 @@
 # Acne scarring and gene expression
 
-**Does the difference between early and 21-day acne papules in the FABP5 minus CRABP2 RNA signal vary by scarring susceptibility?** This project uses Python to reanalyze whole-skin RNA measurements from [NCBI GEO study GSE108110](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE108110).
+**Does the difference between new and older acne papules in the FABP5 minus CRABP2 RNA signal vary by scarring susceptibility?** This project uses Python to reanalyze whole-skin RNA measurements from [NCBI GEO study GSE108110](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE108110).
 
 ## What the analysis found
 
