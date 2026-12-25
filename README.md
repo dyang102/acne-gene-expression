@@ -6,7 +6,7 @@
 
 The comparison was inconclusive. On average, the difference between 21-day and early papules in the FABP5 minus CRABP2 signal was **0.051 log₂ signal units lower** in the scar-prone group. The 95% confidence interval for the group difference ran from **−0.378 to +0.275**, with a two-sided Welch p-value of **0.743**. The interval includes both lower and higher values for the scar-prone group. The first data row in [the results table](results/contrast_estimates.csv) contains these numbers.
 
-![Participant profiles for the FABP5 minus CRABP2 signal in each scarring group](results/paired_expression_profiles.webp)
+![Participant profiles for the FABP5 minus CRABP2 signal in each scarring group](results/paired_expression_profiles.png)
 
 **Figure 1. FABP5 minus CRABP2 RNA signal relative to skin without a visible acne lesion.** Each thin line connects three biopsies from one participant. The thick line shows the group average. Each person's nonlesional biopsy is their zero reference. The early and day-21 samples came from two different papules on the same person. The lines connect paired samples and do not trace a single papule as it heals.
 
