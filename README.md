@@ -59,5 +59,3 @@ The input is the **SOFT formatted family file** on the [GEO study page](https://
 | [requirements.txt](requirements.txt) | Python package versions used to run the analysis. |
 | [results/](results/) | Analysis tables, probe selection decisions, figure previews, and sensitivity checks. |
 | [acne_figures.xlsx](results/acne_figures.xlsx) | Native Excel charts and the cells that supply their data. |
-
-The Python analysis and repository documentation were prepared with assistance from ChatGPT.
